@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -1601,6 +1602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sans-kruti-18/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Trie
 |  |
 | ------- |
